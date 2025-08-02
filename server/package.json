@@ -5,15 +5,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "dotenv -e .env.pod -- bun run src/server.ts",
+    "start": "dotenv -e .env.pod -- node src/server.ts",
     "build": "tsc",
-    "dev": "dotenv -e .env.pod -- bun --watch src/server.ts",
-    "dev:local": "dotenv -e .env.local -- bun --watch src/server.ts",
-    "lint": "bun x eslint src/ --ext .ts,.tsx",
-    "migrate": "dotenv -e .env.pod -- bun x prisma migrate dev --name ",
-    "generate": "dotenv -e .env.pod -- bun x prisma generate",
-    "migrate:local": "dotenv -e .env.local -- bun x prisma migrate dev --name ",
-    "generate:local": "dotenv -e .env.local -- bun x prisma generate"
+    "dev": "dotenv -e .env.pod -- node --watch src/server.ts",
+    "dev:local": "dotenv -e .env.local -- node --watch src/server.ts",
+    "lint": "npx eslint src/ --ext .ts,.tsx",
+    "migrate": "dotenv -e .env.pod -- npx prisma migrate dev --name ",
+    "generate": "dotenv -e .env.pod -- npx prisma generate",
+    "migrate:local": "dotenv -e .env.local -- npx prisma migrate dev --name ",
+    "generate:local": "dotenv -e .env.local -- npx prisma generate"
   },
   "keywords": [],
   "author": "",
@@ -35,7 +35,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.1.3",
-    "@types/bun": "latest",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
     "@types/node": "^24.1.0",
@@ -47,6 +46,6 @@
     "prisma": "^6.13.0",
     "ts-essentials": "^10.1.1",
     "ts-node": "^10.9.2",
-    "typescript": "5.9.2"
+    "typescript": "5.8.3"
   }
 }
