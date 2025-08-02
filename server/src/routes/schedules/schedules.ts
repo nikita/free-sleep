@@ -26,7 +26,7 @@ router.post('/schedules', async (req: Request, res: Response) => {
     logger.error('Invalid schedules update:', validationResult.error);
     res.status(400).json({
       error: 'Invalid request data',
-      details: validationResult?.error?.errors,
+      details: validationResult?.error?.issues,
     });
     return;
   }

@@ -20,7 +20,7 @@ router.post('/deviceStatus', async (req: Request, res: Response) => {
     logger.error('Invalid device status update:', validationResult.error);
     res.status(400).json({
       error: 'Invalid request data',
-      details: validationResult?.error?.errors,
+      details: validationResult?.error?.issues,
     });
     return;
   }
