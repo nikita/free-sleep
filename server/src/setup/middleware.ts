@@ -1,7 +1,7 @@
 import cors from 'cors';
 import express, { type Express } from 'express';
 import os from 'os';
-import logger from '../logger.js';
+import logger from '../logger';
 
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN;
 

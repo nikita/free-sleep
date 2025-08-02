@@ -1,9 +1,9 @@
 import express from 'express';
 import { z } from 'zod';
-import { BASE_PRESETS } from '../../8sleep/basePresets.js';
-import { trimixBase } from '../../8sleep/trimixBaseControl.js';
-import memoryDB from '../../db/memoryDB.js';
-import logger from '../../logger.js';
+import { BASE_PRESETS } from '../../8sleep/basePresets';
+import { trimixBase } from '../../8sleep/trimixBaseControl';
+import memoryDB from '../../db/memoryDB';
+import logger from '../../logger';
 
 const router = express.Router();
 

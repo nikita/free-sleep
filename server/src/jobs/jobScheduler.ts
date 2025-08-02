@@ -1,19 +1,19 @@
 import chokidar from 'chokidar';
 import moment from 'moment-timezone';
 import schedule from 'node-schedule';
-import config from '../config.js';
-import schedulesDB from '../db/schedules.js';
-import type { DayOfWeek, Side } from '../db/schedulesSchema.js';
-import settingsDB from '../db/settings.js';
-import logger from '../logger.js';
-import { scheduleAlarm } from './alarmScheduler.js';
-import { scheduleElevations } from './baseScheduler.js';
+import config from '../config';
+import schedulesDB from '../db/schedules';
+import type { DayOfWeek, Side } from '../db/schedulesSchema';
+import settingsDB from '../db/settings';
+import logger from '../logger';
+import { scheduleAlarm } from './alarmScheduler';
+import { scheduleElevations } from './baseScheduler';
 import {
   schedulePowerOffAndSleepAnalysis,
   schedulePowerOn,
-} from './powerScheduler.js';
-import { schedulePrimingRebootAndCalibration } from './primeScheduler.js';
-import { scheduleTemperatures } from './temperatureScheduler.js';
+} from './powerScheduler';
+import { schedulePrimingRebootAndCalibration } from './primeScheduler';
+import { scheduleTemperatures } from './temperatureScheduler';
 
 const isJobSetupRunning = false;
 

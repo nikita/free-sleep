@@ -1,6 +1,6 @@
 import { exec } from 'child_process';
 import fs from 'fs';
-import logger from '../logger.js';
+import logger from '../logger';
 
 type ExecutePythonScriptArgs = {
   script: string;

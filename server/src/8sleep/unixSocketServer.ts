@@ -1,7 +1,7 @@
 import { unlink as unlinkCb } from 'fs';
 import { createServer, type Server, type Socket } from 'net';
-import logger from '../logger.js';
-import { toPromise } from './promises.js';
+import logger from '../logger';
+import { toPromise } from './promises';
 
 async function unlink(path: string) {
   // @ts-ignore

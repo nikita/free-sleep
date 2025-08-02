@@ -1,18 +1,18 @@
 import type { Socket } from 'net';
-import config from '../config.js';
-import logger from '../logger.js';
-import type { DeviceStatus } from '../routes/deviceStatus/deviceStatusSchema.js';
-import { type FrankenCommand, frankenCommands } from './deviceApi.js';
-import { loadDeviceStatus } from './loadDeviceStatus.js';
-import { MessageStream } from './messageStream.js';
+import config from '../config';
+import logger from '../logger';
+import type { DeviceStatus } from '../routes/deviceStatus/deviceStatusSchema';
+import { type FrankenCommand, frankenCommands } from './deviceApi';
+import { loadDeviceStatus } from './loadDeviceStatus';
+import { MessageStream } from './messageStream';
 import {
   type PromiseStream,
   PromiseStreams,
   type PromiseWriteStream,
-} from './promiseStream.js';
-import { wait } from './promises.js';
-import { SequentialQueue } from './sequentialQueue.js';
-import { UnixSocketServer } from './unixSocketServer.js';
+} from './promiseStream';
+import { wait } from './promises';
+import { SequentialQueue } from './sequentialQueue';
+import { UnixSocketServer } from './unixSocketServer';
 
 export class Franken {
   public constructor(

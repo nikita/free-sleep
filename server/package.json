@@ -5,10 +5,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "dotenv -e .env.pod -- node src/server.ts",
+    "start": "dotenv -e .env.pod -- tsx src/server.ts",
     "build": "tsc",
-    "dev": "dotenv -e .env.pod -- node --watch src/server.ts",
-    "dev:local": "dotenv -e .env.local -- node --watch src/server.ts",
+    "dev": "dotenv -e .env.pod -- tsx watch src/server.ts",
+    "dev:local": "dotenv -e .env.local -- tsx watch src/server.ts",
     "lint": "npx eslint src/ --ext .ts,.tsx",
     "migrate": "dotenv -e .env.pod -- npx prisma migrate dev --name ",
     "generate": "dotenv -e .env.pod -- npx prisma generate",
@@ -46,6 +46,7 @@
     "prisma": "^6.13.0",
     "ts-essentials": "^10.1.1",
     "ts-node": "^10.9.2",
+    "tsx": "^4.20.3",
     "typescript": "5.8.3"
   }
 }

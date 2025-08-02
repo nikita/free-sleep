@@ -1,7 +1,7 @@
 import cbor from 'cbor';
 import _ from 'lodash';
-import logger from '../logger.js';
-import { getFranken } from './frankenServer.js';
+import logger from '../logger';
+import { getFranken } from './frankenServer';
 
 export const frankenCommands = {
   HELLO: '0',

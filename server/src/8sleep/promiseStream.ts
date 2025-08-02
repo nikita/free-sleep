@@ -7,7 +7,7 @@
 // @eight/promises && @eight/promise-streams
 
 import { Duplex, Readable, Writable } from 'stream';
-import { toPromise } from './promises.js';
+import { toPromise } from './promises';
 
 class StreamReader {
   constructor(stream, errorTransform) {

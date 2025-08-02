@@ -1,5 +1,5 @@
-import type { DayOfWeek, Side, Time } from '../db/schedulesSchema.js';
-import logger from '../logger.js';
+import type { DayOfWeek, Side, Time } from '../db/schedulesSchema';
+import logger from '../logger';
 
 export const DAYS_OF_WEEK = [
   'sunday',

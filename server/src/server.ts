@@ -1,13 +1,13 @@
 import express from 'express';
 import type { Server } from 'http';
 import schedule from 'node-schedule';
-import { FrankenMonitor } from './8sleep/frankenMonitor.js';
-import { getFranken, getFrankenServer } from './8sleep/frankenServer.js';
-import config from './config.js';
-import './jobs/jobScheduler.js';
-import logger from './logger.js';
-import setupMiddleware from './setup/middleware.js';
-import setupRoutes from './setup/routes.js';
+import { FrankenMonitor } from './8sleep/frankenMonitor';
+import { getFranken, getFrankenServer } from './8sleep/frankenServer';
+import config from './config';
+import './jobs/jobScheduler';
+import logger from './logger';
+import setupMiddleware from './setup/middleware';
+import setupRoutes from './setup/routes';
 
 const port = 3000;
 const app = express();

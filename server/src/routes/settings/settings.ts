@@ -1,11 +1,11 @@
 import express, { type Request, type Response } from 'express';
 import _ from 'lodash';
-import logger from '../../logger.js';
+import logger from '../../logger';
 
 const router = express.Router();
 
-import settingsDB from '../../db/settings.js';
-import { SettingsSchema } from '../../db/settingsSchema.js';
+import settingsDB from '../../db/settings';
+import { SettingsSchema } from '../../db/settingsSchema';
 
 router.get('/settings', async (req: Request, res: Response) => {
   await settingsDB.read();

@@ -1,9 +1,9 @@
 import cbor from 'cbor';
 import moment from 'moment-timezone';
-import { executeFunction } from '../8sleep/deviceApi.js';
-import type { DailySchedule, DayOfWeek, Side } from '../db/schedulesSchema.js';
-import type { Settings } from '../db/settingsSchema.js';
-import logger from '../logger.js';
+import { executeFunction } from '../8sleep/deviceApi';
+import type { DailySchedule, DayOfWeek, Side } from '../db/schedulesSchema';
+import type { Settings } from '../db/settingsSchema';
+import logger from '../logger';
 
 export const scheduleAlarm = (
   settingsData: Settings,

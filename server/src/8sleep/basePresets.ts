@@ -1,4 +1,4 @@
-import type { BasePosition } from '../routes/baseControl/baseControl.js';
+import type { BasePosition } from '../routes/baseControl/baseControl';
 
 export const BASE_PRESETS: Record<
   'flat' | 'sleep' | 'relax' | 'read',

@@ -5,11 +5,11 @@ import type {
   DayOfWeek,
   Side,
   Time,
-} from '../db/schedulesSchema.js';
-import type { Settings } from '../db/settingsSchema.js';
-import type { TimeZone } from '../db/timeZones.js';
-import { updateDeviceStatus } from '../routes/deviceStatus/updateDeviceStatus.js';
-import { getDayIndexForSchedule, logJob } from './utils.js';
+} from '../db/schedulesSchema';
+import type { Settings } from '../db/settingsSchema';
+import type { TimeZone } from '../db/timeZones';
+import { updateDeviceStatus } from '../routes/deviceStatus/updateDeviceStatus';
+import { getDayIndexForSchedule, logJob } from './utils';
 
 const scheduleAdjustment = (
   timeZone: TimeZone,

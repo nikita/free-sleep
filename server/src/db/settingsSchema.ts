@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import { TimeSchema } from './schedulesSchema.js';
-import { TIME_ZONES } from './timeZones.js';
+import { TimeSchema } from './schedulesSchema';
+import { TIME_ZONES } from './timeZones';
 
 export const TEMPERATURES = ['celsius', 'fahrenheit'] as const;
 const Temperatures = z.enum(TEMPERATURES);

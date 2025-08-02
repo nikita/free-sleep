@@ -2,12 +2,12 @@
 import _ from 'lodash';
 import { Low } from 'lowdb';
 import { JSONFile } from 'lowdb/node';
-import config from '../config.js';
+import config from '../config';
 import type {
   DailySchedule,
   Schedules,
   SideSchedule,
-} from './schedulesSchema.js';
+} from './schedulesSchema';
 
 const defaultDailySchedule: DailySchedule = {
   temperatures: {},

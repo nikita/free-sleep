@@ -1,7 +1,7 @@
 import { ChildProcess, spawn } from 'child_process';
 import { readFile } from 'fs/promises';
-import memoryDB from '../db/memoryDB.js';
-import logger from '../logger.js';
+import memoryDB from '../db/memoryDB';
+import logger from '../logger';
 
 // Configuration file path
 const BASE_CONFIG_PATH = '/persistent/AdjustableBaseConfiguration.json';

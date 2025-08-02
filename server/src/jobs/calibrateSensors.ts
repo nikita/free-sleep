@@ -1,5 +1,5 @@
-import type { Side } from '../db/schedulesSchema.js';
-import { executePythonScript } from './executePython.js';
+import type { Side } from '../db/schedulesSchema';
+import { executePythonScript } from './executePython';
 
 export const executeCalibrateSensors = (
   side: Side,

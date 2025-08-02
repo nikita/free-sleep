@@ -1,17 +1,17 @@
 import schedule from 'node-schedule';
-import { BASE_PRESETS } from '../8sleep/basePresets.js';
-import { trimixBase } from '../8sleep/trimixBaseControl.js';
+import { BASE_PRESETS } from '../8sleep/basePresets';
+import { trimixBase } from '../8sleep/trimixBaseControl';
 import type {
   BaseElevation,
   DailySchedule,
   DayOfWeek,
   Side,
   Time,
-} from '../db/schedulesSchema.js';
-import type { Settings } from '../db/settingsSchema.js';
-import type { TimeZone } from '../db/timeZones.js';
-import logger from '../logger.js';
-import { getDayIndexForSchedule, logJob } from './utils.js';
+} from '../db/schedulesSchema';
+import type { Settings } from '../db/settingsSchema';
+import type { TimeZone } from '../db/timeZones';
+import logger from '../logger';
+import { getDayIndexForSchedule, logJob } from './utils';
 
 const scheduleElevation = (
   timeZone: TimeZone,

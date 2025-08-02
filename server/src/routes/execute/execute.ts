@@ -1,6 +1,6 @@
 import express, { type Request, type Response } from 'express';
-import { executeFunction, frankenCommands } from '../../8sleep/deviceApi.js';
-import logger from '../../logger.js';
+import { executeFunction, frankenCommands } from '../../8sleep/deviceApi';
+import logger from '../../logger';
 
 const router = express.Router();
 

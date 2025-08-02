@@ -1,4 +1,4 @@
-import type { Side } from './schedulesSchema.js';
+import type { Side } from './schedulesSchema';
 
 export interface VitalRecord {
   id: number;

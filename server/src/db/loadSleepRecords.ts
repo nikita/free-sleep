@@ -1,8 +1,8 @@
 // Helper file to load raw sleep records from SQLite and convert the epoch timestamps -> ISO8601
 import type { sleep_records as PrismaSleepRecord } from '.prisma/client';
 import moment from 'moment-timezone';
-import type { SleepRecord } from './prismaDbTypes.js';
-import settingsDB from './settings.js';
+import type { SleepRecord } from './prismaDbTypes';
+import settingsDB from './settings';
 
 export const loadSleepRecords = async (
   sleepRecords: PrismaSleepRecord[],

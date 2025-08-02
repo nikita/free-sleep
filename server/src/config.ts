@@ -1,5 +1,5 @@
 import { existsSync, readFileSync } from 'fs';
-import logger from './logger.js';
+import logger from './logger';
 
 function checkIfDacSockPathConfigured(): string | undefined {
   try {

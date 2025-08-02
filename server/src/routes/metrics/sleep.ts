@@ -1,12 +1,12 @@
 import type { Prisma } from '@prisma/client';
 import express, { type Request, type Response } from 'express';
 import moment from 'moment-timezone';
-import { loadSleepRecords } from '../../db/loadSleepRecords.js';
-import prisma from '../../db/prisma.js';
+import { loadSleepRecords } from '../../db/loadSleepRecords';
+import prisma from '../../db/prisma';
 import {
   type SleepRecord,
   sleepRecordSchema,
-} from '../../db/sleepRecordsSchema.js';
+} from '../../db/sleepRecordsSchema';
 
 const router = express.Router();
 

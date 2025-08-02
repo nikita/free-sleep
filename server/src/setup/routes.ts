@@ -1,14 +1,14 @@
 import express, { type Express } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import baseControl from '../routes/baseControl/baseControl.js';
-import deviceStatus from '../routes/deviceStatus/deviceStatus.js';
-import execute from '../routes/execute/execute.js';
-import logs from '../routes/logs/logs.js';
-import sleep from '../routes/metrics/sleep.js';
-import vitals from '../routes/metrics/vitals.js';
-import schedules from '../routes/schedules/schedules.js';
-import settings from '../routes/settings/settings.js';
+import baseControl from '../routes/baseControl/baseControl';
+import deviceStatus from '../routes/deviceStatus/deviceStatus';
+import execute from '../routes/execute/execute';
+import logs from '../routes/logs/logs';
+import sleep from '../routes/metrics/sleep';
+import vitals from '../routes/metrics/vitals';
+import schedules from '../routes/schedules/schedules';
+import settings from '../routes/settings/settings';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);

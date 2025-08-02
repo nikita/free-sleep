@@ -1,7 +1,7 @@
 import express, { type Request, type Response } from 'express';
 import _ from 'lodash';
 import type { DeepPartial } from 'ts-essentials';
-import schedulesDB from '../../db/schedules.js';
+import schedulesDB from '../../db/schedules';
 import {
   type DailySchedule,
   type DayOfWeek,
@@ -9,8 +9,8 @@ import {
   SchedulesSchema,
   type Side,
   type SideSchedule,
-} from '../../db/schedulesSchema.js';
-import logger from '../../logger.js';
+} from '../../db/schedulesSchema';
+import logger from '../../logger';
 
 const router = express.Router();
 

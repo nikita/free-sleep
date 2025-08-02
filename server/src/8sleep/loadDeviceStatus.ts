@@ -1,9 +1,9 @@
 import cbor from 'cbor';
 import _ from 'lodash';
 import { z } from 'zod';
-import memoryDB from '../db/memoryDB.js';
-import logger from '../logger.js';
-import type { DeviceStatus } from '../routes/deviceStatus/deviceStatusSchema.js';
+import memoryDB from '../db/memoryDB';
+import logger from '../logger';
+import type { DeviceStatus } from '../routes/deviceStatus/deviceStatusSchema';
 
 const RawDeviceData = z.object({
   tgHeatLevelR: z.string().regex(/^-?\d+$/, {

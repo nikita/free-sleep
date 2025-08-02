@@ -1,12 +1,12 @@
 import moment from 'moment-timezone';
 import schedule from 'node-schedule';
-import type { DailySchedule, DayOfWeek, Side } from '../db/schedulesSchema.js';
-import type { Settings } from '../db/settingsSchema.js';
-import type { TimeZone } from '../db/timeZones.js';
-import logger from '../logger.js';
-import { updateDeviceStatus } from '../routes/deviceStatus/updateDeviceStatus.js';
-import { executeAnalyzeSleep } from './analyzeSleep.js';
-import { getDayIndexForSchedule, getDayOfWeekIndex, logJob } from './utils.js';
+import type { DailySchedule, DayOfWeek, Side } from '../db/schedulesSchema';
+import type { Settings } from '../db/settingsSchema';
+import type { TimeZone } from '../db/timeZones';
+import logger from '../logger';
+import { updateDeviceStatus } from '../routes/deviceStatus/updateDeviceStatus';
+import { executeAnalyzeSleep } from './analyzeSleep';
+import { getDayIndexForSchedule, getDayOfWeekIndex, logJob } from './utils';
 
 export const schedulePowerOn = (
   settingsData: Settings,
