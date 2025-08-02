@@ -26,7 +26,7 @@ export default function (app: Express) {
   app.use(express.static(path.join(__dirname, '../../public')));
 
   // Catch-all route to serve the React app for any unknown route
-  app.get('*', (req, res) => {
+  app.get('{*splat}', (req, res) => {
     res.sendFile(path.resolve(__dirname, '../../public', 'index.html'));
   });
 }
