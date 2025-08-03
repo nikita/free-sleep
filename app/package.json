@@ -7,7 +7,6 @@
     "start": "vite --port 3000",
     "build": "vite build && tsc",
     "serve": "vite preview",
-    "test": "vitest run",
     "format": "biome format",
     "lint": "biome lint",
     "check": "biome check"
@@ -50,8 +49,8 @@
     "@types/react-dom": "^19.1.7",
     "@vitejs/plugin-react": "^4.7.0",
     "sass-embedded": "^1.89.2",
+    "ts-essentials": "^10.1.1",
     "typescript": "^5.9.2",
     "vite": "^7.0.6",
-    "vitest": "^3.2.4"
   }
 }

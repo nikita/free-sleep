@@ -74,7 +74,7 @@ export default function VitalsLineChart({
               moment(periodStart).format('HH:mm'),
           },
         ]}
-        legend={{ hidden: true }}
+        hideLegend={true}
         series={[
           {
             id: label,

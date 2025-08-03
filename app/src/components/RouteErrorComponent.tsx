@@ -4,7 +4,7 @@ import { Box, Button, Typography } from '@mui/material';
 import { useEffect } from 'react';
 import { useRouter } from '@tanstack/react-router';
 
-export default function RouteErrorComponent({ error, reset }: ErrorComponentProps) {
+export default function RouteErrorComponent({ error }: ErrorComponentProps) {
   const router = useRouter();
   const queryErrorResetBoundary = useQueryErrorResetBoundary();
 
