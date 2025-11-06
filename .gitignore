@@ -14,6 +14,9 @@ tmp
 
 *.log
 
+server/.env.local
+server/.env.pod
+
 server/lowdb/*
 server/~/free-sleep-database
 !.gitkeep
