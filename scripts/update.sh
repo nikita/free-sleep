@@ -21,7 +21,17 @@ fi
 echo "Attempting to reinstall free-sleep..."
 if /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/nikita/free-sleep/main/scripts/install.sh)"; then
   echo "Reinstall successful."
-   rm -rf "/home/dac/$BACKUP_NAME"
+  if [ -f "/home/dac/$BACKUP_NAME/server/.env.pod" ]; then
+    echo "Restoring existing .env.pod configuration..."
+    cp "/home/dac/$BACKUP_NAME/server/.env.pod" /home/dac/free-sleep/server/.env.pod
+    chown dac:dac /home/dac/free-sleep/server/.env.pod
+  fi
+  if [ -f "/home/dac/$BACKUP_NAME/server/.env.local" ]; then
+    echo "Restoring existing .env.local configuration..."
+    cp "/home/dac/$BACKUP_NAME/server/.env.local" /home/dac/free-sleep/server/.env.local
+    chown dac:dac /home/dac/free-sleep/server/.env.local
+  fi
+  rm -rf "/home/dac/$BACKUP_NAME"
 else
   echo "Reinstall failed. Restoring from backup..."
   rm -rf /home/dac/free-sleep

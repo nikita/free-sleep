@@ -106,6 +106,8 @@ The server is composed of the following key components:
    ```bash
    bun start
    ```
+5. Copy `server/.env.pod.sample` to `server/.env.pod` and adjust any environment-specific values as needed. Fresh Pod installs perform this automatically, and future updates leave your customized `.env.pod` in place.
+6. For local development, copy `server/.env.local.sample` to `server/.env.local` and tailor it to your machine. The installer seeds it once, and updates preserve your local overrides.
 
 ---
 
